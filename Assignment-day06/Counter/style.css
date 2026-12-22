@@ -1,0 +1,110 @@
+body {
+    background-color: #f0f6ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.container {
+    margin-top: 40px;
+}
+
+h2 {
+    margin-bottom: 25px;
+}
+
+.counter-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+#counter {
+    font-size: 60px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.col-md-4 {
+    flex: 1;
+}
+
+.value-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.value-card h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.value-card p {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.row .col-md-4:nth-child(1) h2 {
+    color: green;
+}
+
+.row .col-md-4:nth-child(2) h2 {
+    color: red;
+}
+
+.row .col-md-4:nth-child(3) h2 {
+    color: black;
+}
+
+button {
+    min-width: 120px;
+    margin: 5px;
+    padding: 10px 20px !important;
+    font-weight: bold !important;
+    border-radius: 8px !important;
+}
+
+.counter-box {
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+.value-card {
+    transition: transform 0.2s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Increment Button */
+#increment {
+    background-color: green;
+    border-color: green;
+    color: white;
+}
+
+/* Decrement Button */
+#decrement {
+    background-color: red;
+    border-color: red;
+    color: white;
+}
+
+/* Reset Button */
+#reset {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: white;
+}

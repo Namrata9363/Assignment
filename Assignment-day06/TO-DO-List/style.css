@@ -1,0 +1,135 @@
+
+body {
+    background-color: #f3f0ff;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 520px;
+    background-color: white;
+    margin: 40px auto;
+    padding: 25px;
+    border: 1px solid #ddd6fe;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #29245c;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+/* Input and Add Task */
+#todo-form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+#todo-form .form-group {
+    flex: 1;
+}
+
+#todo-input {
+    height: 42px;
+    border-radius: 9px;
+}
+
+#todo-form button {
+    background-color: #7138cc;
+    border-color: #7138cc;
+    color: white;
+    font-weight: bold;
+    height: 42px;
+}
+
+/* Task counters */
+.row {
+    display: flex;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.row .col-6 {
+    flex: 1;
+    padding: 0;
+}
+
+.task-count {
+    background-color: #e4f1ff;
+    color: #174b9b;
+    padding: 12px 5px;
+    text-align: center;
+    border-radius: 9px;
+    font-weight: bold;
+}
+
+.completed-count {
+    background-color: #e1f5e4;
+    color: #217a35;
+    padding: 12px 5px;
+    text-align: center;
+    border-radius: 9px;
+    font-weight: bold;
+}
+
+/* Task list */
+#todo-list {
+    margin-top: 15px;
+}
+
+#todo-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+    padding: 12px;
+    border: 1px solid #e5e5e5;
+    border-radius: 9px;
+    background-color: white;
+}
+
+#todo-list li span {
+    flex: 1;
+    font-weight: 500;
+}
+
+#todo-list input[type="checkbox"] {
+    width: 19px;
+    height: 19px;
+    cursor: pointer;
+}
+
+/* Completed task */
+#todo-list li.completed {
+    background-color: #e1f5e4;
+}
+
+#todo-list li.completed span {
+    text-decoration: line-through;
+    color: #555;
+}
+
+/* Delete button */
+#todo-list button {
+    background-color: #dc3545;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+@media (max-width: 480px) {
+    .container {
+        margin: 15px auto;
+        padding: 15px;
+    }
+
+    #todo-form {
+        flex-wrap: wrap;
+    }
+}
